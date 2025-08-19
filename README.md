@@ -21,3 +21,7 @@ Improve frontend with Bootstrap
 
 Create an admin dashboard
 
+## 🔗 Project Link
+You can view the repository here: [Django Forms Project](https://github.com/prernamhaske4-gif/djangoformsproject)
+
+
